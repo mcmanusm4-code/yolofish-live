@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_changed": "2026-12-10T05:22:47.508606+00:00"
+    "last_changed": "2026-12-10T21:10:58.407781+00:00"
   },
   "current_draft": {
     "created": 1785694854853,
@@ -376,12 +376,12 @@
         "11563",
         "11620",
         "12489",
-        "12494",
         "12508",
         "13276",
         "13285",
         "13287",
-        "6130",
+        "2505",
+        "6083",
         "6803",
         "7594",
         "8130",
@@ -397,12 +397,12 @@
         "11563": 0.0,
         "11620": 0.0,
         "12489": 0.0,
-        "12494": 0.0,
         "12508": 0.0,
         "13276": 0.0,
         "13285": 0.0,
         "13287": 0.0,
-        "6130": 0.0,
+        "2505": 0.0,
+        "6083": 0.0,
         "6803": 0.0,
         "7594": 0.0,
         "8130": 0.0,
@@ -420,10 +420,10 @@
         "8155",
         "10229",
         "11620",
-        "8130",
+        "2505",
         "13276",
         "12489",
-        "11533",
+        "6083",
         "JAX"
       ],
       "starters_points": [
@@ -952,6 +952,56 @@
     }
   ],
   "current_week_transactions": [
+    {
+      "adds": {
+        "6083": 5
+      },
+      "consenter_ids": [
+        5
+      ],
+      "created": 1796902236837,
+      "creator": "470261764949274624",
+      "draft_picks": [],
+      "drops": {
+        "12494": 5
+      },
+      "leg": 14,
+      "metadata": null,
+      "roster_ids": [
+        5
+      ],
+      "settings": null,
+      "status": "complete",
+      "status_updated": 1796902236837,
+      "transaction_id": "1436715749363183616",
+      "type": "free_agent",
+      "waiver_budget": []
+    },
+    {
+      "adds": {
+        "2505": 5
+      },
+      "consenter_ids": [
+        5
+      ],
+      "created": 1796902176516,
+      "creator": "470261764949274624",
+      "draft_picks": [],
+      "drops": {
+        "6130": 5
+      },
+      "leg": 14,
+      "metadata": null,
+      "roster_ids": [
+        5
+      ],
+      "settings": null,
+      "status": "complete",
+      "status_updated": 1796902176516,
+      "transaction_id": "1436715496354357248",
+      "type": "free_agent",
+      "waiver_budget": []
+    },
     {
       "adds": {
         "11834": 7
@@ -6588,9 +6638,9 @@
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
-    "last_message_id": "1436620244440350720",
+    "last_message_id": "1436715749468045312",
     "last_message_text_map": null,
-    "last_message_time": 1796879466690,
+    "last_message_time": 1796902236863,
     "last_pinned_message_id": null,
     "last_read_id": null,
     "league_id": "1389708582278148096",
@@ -6707,7 +6757,7 @@
       "daily_waivers": 1,
       "daily_waivers_days": 1024,
       "daily_waivers_hour": 0,
-      "daily_waivers_last_ran": 9,
+      "daily_waivers_last_ran": 10,
       "disable_adds": 0,
       "disable_trades": 0,
       "divisions": 4,
@@ -7367,12 +7417,12 @@
         "11563",
         "11620",
         "12489",
-        "12494",
         "12508",
         "13276",
         "13285",
         "13287",
-        "6130",
+        "2505",
+        "6083",
         "6803",
         "7594",
         "8130",
@@ -7408,10 +7458,10 @@
         "8155",
         "10229",
         "11620",
-        "8130",
+        "2505",
         "13276",
         "12489",
-        "11533",
+        "6083",
         "JAX"
       ],
       "taxi": null
