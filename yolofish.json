@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_changed": "2026-12-16T22:41:04.349030+00:00"
+    "last_changed": "2026-12-17T09:13:08.106897+00:00"
   },
   "current_draft": {
     "created": 1785694854853,
@@ -230,11 +230,11 @@
       "players": [
         "10219",
         "10859",
-        "11729",
         "12512",
         "12526",
         "12527",
         "13269",
+        "4147",
         "421",
         "4984",
         "5119",
@@ -249,11 +249,11 @@
       "players_points": {
         "10219": 0.0,
         "10859": 0.0,
-        "11729": 0.0,
         "12512": 0.0,
         "12526": 0.0,
         "12527": 0.0,
         "13269": 0.0,
+        "4147": 0.0,
         "421": 0.0,
         "4984": 0.0,
         "5119": 0.0,
@@ -569,7 +569,7 @@
         "9500",
         "13279",
         "12502",
-        "11834",
+        "11646",
         "11628",
         "2020",
         "TB"
@@ -952,6 +952,36 @@
     }
   ],
   "current_week_transactions": [
+    {
+      "adds": {
+        "4147": 3
+      },
+      "consenter_ids": [
+        3
+      ],
+      "created": 1797431139946,
+      "creator": "872279829003878400",
+      "draft_picks": [],
+      "drops": {
+        "11729": 3
+      },
+      "leg": 15,
+      "metadata": {
+        "notes": "Your waiver claim was processed successfully!"
+      },
+      "roster_ids": [
+        3
+      ],
+      "settings": {
+        "seq": 0,
+        "waiver_bid": 0
+      },
+      "status": "complete",
+      "status_updated": 1797491174850,
+      "transaction_id": "1438934129784684544",
+      "type": "waiver",
+      "waiver_budget": []
+    },
     {
       "adds": {
         "11588": 9
@@ -6611,9 +6641,9 @@
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
-    "last_message_id": "1438927434215882752",
+    "last_message_id": "1439185934552670208",
     "last_message_text_map": null,
-    "last_message_time": 1797429543597,
+    "last_message_time": 1797491174880,
     "last_pinned_message_id": null,
     "last_read_id": null,
     "league_id": "1389708582278148096",
@@ -6730,7 +6760,7 @@
       "daily_waivers": 1,
       "daily_waivers_days": 1024,
       "daily_waivers_hour": 0,
-      "daily_waivers_last_ran": 16,
+      "daily_waivers_last_ran": 17,
       "disable_adds": 0,
       "disable_trades": 0,
       "divisions": 4,
@@ -7218,7 +7248,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 55,
-        "waiver_position": 8,
+        "waiver_position": 7,
         "wins": 8
       },
       "starters": [
@@ -7253,11 +7283,11 @@
       "players": [
         "10219",
         "10859",
-        "11729",
         "12512",
         "12526",
         "12527",
         "13269",
+        "4147",
         "421",
         "4984",
         "5119",
@@ -7283,7 +7313,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 6,
-        "waiver_position": 3,
+        "waiver_position": 12,
         "wins": 12
       },
       "starters": [
@@ -7349,7 +7379,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 150,
-        "waiver_position": 5,
+        "waiver_position": 4,
         "wins": 9
       },
       "starters": [
@@ -7424,7 +7454,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 150,
-        "waiver_position": 9,
+        "waiver_position": 8,
         "wins": 8
       },
       "starters": [
@@ -7503,7 +7533,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 102,
-        "waiver_position": 7,
+        "waiver_position": 6,
         "wins": 9
       },
       "starters": [
@@ -7569,7 +7599,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 137,
-        "waiver_position": 12,
+        "waiver_position": 11,
         "wins": 3
       },
       "starters": [
@@ -7580,7 +7610,7 @@
         "9500",
         "13279",
         "12502",
-        "11834",
+        "11646",
         "11628",
         "2020",
         "TB"
@@ -7635,7 +7665,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 150,
-        "waiver_position": 6,
+        "waiver_position": 5,
         "wins": 11
       },
       "starters": [
@@ -7765,7 +7795,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 150,
-        "waiver_position": 10,
+        "waiver_position": 9,
         "wins": 8
       },
       "starters": [
@@ -7828,7 +7858,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 2,
-        "waiver_position": 4,
+        "waiver_position": 3,
         "wins": 3
       },
       "starters": [
@@ -7910,7 +7940,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 150,
-        "waiver_position": 11,
+        "waiver_position": 10,
         "wins": 7
       },
       "starters": [
