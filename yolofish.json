@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_changed": "2026-12-22T15:55:06.974664+00:00"
+    "last_changed": "2026-12-23T07:46:53.452493+00:00"
   },
   "current_draft": {
     "created": 1785694854853,
@@ -80,7 +80,7 @@
   "current_week_matchups": [
     {
       "custom_points": null,
-      "matchup_id": null,
+      "matchup_id": 6,
       "players": [
         "11539",
         "11566",
@@ -154,7 +154,7 @@
     },
     {
       "custom_points": null,
-      "matchup_id": null,
+      "matchup_id": 4,
       "players": [
         "11292",
         "11576",
@@ -226,7 +226,7 @@
     },
     {
       "custom_points": null,
-      "matchup_id": null,
+      "matchup_id": 1,
       "players": [
         "10859",
         "12512",
@@ -296,7 +296,7 @@
     },
     {
       "custom_points": null,
-      "matchup_id": null,
+      "matchup_id": 3,
       "players": [
         "11584",
         "11604",
@@ -370,7 +370,7 @@
     },
     {
       "custom_points": null,
-      "matchup_id": null,
+      "matchup_id": 4,
       "players": [
         "10229",
         "11435",
@@ -442,7 +442,7 @@
     },
     {
       "custom_points": null,
-      "matchup_id": null,
+      "matchup_id": 2,
       "players": [
         "11560",
         "11632",
@@ -514,7 +514,7 @@
     },
     {
       "custom_points": null,
-      "matchup_id": null,
+      "matchup_id": 5,
       "players": [
         "11565",
         "11628",
@@ -586,7 +586,7 @@
     },
     {
       "custom_points": null,
-      "matchup_id": null,
+      "matchup_id": 2,
       "players": [
         "11559",
         "12185",
@@ -660,7 +660,7 @@
     },
     {
       "custom_points": null,
-      "matchup_id": null,
+      "matchup_id": 5,
       "players": [
         "10213",
         "10232",
@@ -734,7 +734,7 @@
     },
     {
       "custom_points": null,
-      "matchup_id": null,
+      "matchup_id": 1,
       "players": [
         "11557",
         "11564",
@@ -806,7 +806,7 @@
     },
     {
       "custom_points": null,
-      "matchup_id": null,
+      "matchup_id": 6,
       "players": [
         "11635",
         "12469",
@@ -876,7 +876,7 @@
     },
     {
       "custom_points": null,
-      "matchup_id": null,
+      "matchup_id": 3,
       "players": [
         "10218",
         "11562",
