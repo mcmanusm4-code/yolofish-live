@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_changed": "2026-12-23T15:15:19.857400+00:00"
+    "last_changed": "2026-12-24T00:57:17.361923+00:00"
   },
   "current_draft": {
     "created": 1785694854853,
@@ -677,7 +677,6 @@
         "13317",
         "13424",
         "4943",
-        "5045",
         "7839",
         "8116",
         "8208",
@@ -698,7 +697,6 @@
         "13317": 0.0,
         "13424": 0.0,
         "4943": 0.0,
-        "5045": 0.0,
         "7839": 0.0,
         "8116": 0.0,
         "8208": 0.0,
@@ -716,7 +714,7 @@
         "13317",
         "10236",
         "10213",
-        "5045",
+        "13424",
         "7839",
         "PIT"
       ],
@@ -950,6 +948,29 @@
     }
   ],
   "current_week_transactions": [
+    {
+      "adds": null,
+      "consenter_ids": [
+        9
+      ],
+      "created": 1798069552575,
+      "creator": "470384580994527232",
+      "draft_picks": [],
+      "drops": {
+        "5045": 9
+      },
+      "leg": 16,
+      "metadata": null,
+      "roster_ids": [
+        9
+      ],
+      "settings": null,
+      "status": "complete",
+      "status_updated": 1798069552575,
+      "transaction_id": "1441611826428121088",
+      "type": "free_agent",
+      "waiver_budget": []
+    },
     {
       "adds": {
         "12535": 3
@@ -6634,9 +6655,9 @@
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
-    "last_message_id": "1441460705592102912",
+    "last_message_id": "1441611826545565696",
     "last_message_text_map": null,
-    "last_message_time": 1798033522560,
+    "last_message_time": 1798069552603,
     "last_pinned_message_id": null,
     "last_read_id": null,
     "league_id": "1389708582278148096",
@@ -7699,7 +7720,6 @@
         "13317",
         "13424",
         "4943",
-        "5045",
         "7839",
         "8116",
         "8208",
@@ -7707,8 +7727,7 @@
         "PIT"
       ],
       "reserve": [
-        "10232",
-        "12517"
+        "10232"
       ],
       "roster_id": 9,
       "settings": {
@@ -7735,7 +7754,7 @@
         "13317",
         "10236",
         "10213",
-        "5045",
+        "13424",
         "7839",
         "PIT"
       ],
