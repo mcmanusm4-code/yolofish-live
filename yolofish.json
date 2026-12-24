@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_changed": "2026-12-24T00:57:17.361923+00:00"
+    "last_changed": "2026-12-24T07:17:32.380779+00:00"
   },
   "current_draft": {
     "created": 1785694854853,
@@ -448,7 +448,6 @@
       "players": [
         "11560",
         "11632",
-        "12472",
         "1466",
         "3163",
         "4137",
@@ -456,10 +455,11 @@
         "5850",
         "6083",
         "6790",
+        "7021",
         "7526",
         "8134",
-        "8154",
         "9221",
+        "9225",
         "9228",
         "CLE",
         "LAC",
@@ -468,7 +468,6 @@
       "players_points": {
         "11560": 0.0,
         "11632": 0.0,
-        "12472": 0.0,
         "1466": 0.0,
         "3163": 0.0,
         "4137": 0.0,
@@ -476,10 +475,11 @@
         "5850": 0.0,
         "6083": 0.0,
         "6790": 0.0,
+        "7021": 0.0,
         "7526": 0.0,
         "8134": 0.0,
-        "8154": 0.0,
         "9221": 0.0,
+        "9225": 0.0,
         "9228": 0.0,
         "CLE": 0.0,
         "LAC": 0.0,
@@ -948,6 +948,77 @@
     }
   ],
   "current_week_transactions": [
+    {
+      "adds": {
+        "7021": 6
+      },
+      "consenter_ids": [
+        6
+      ],
+      "created": 1798088145419,
+      "creator": "470266618262319104",
+      "draft_picks": [],
+      "drops": {
+        "8154": 6
+      },
+      "leg": 16,
+      "metadata": null,
+      "roster_ids": [
+        6
+      ],
+      "settings": null,
+      "status": "complete",
+      "status_updated": 1798088145419,
+      "transaction_id": "1441689810468081664",
+      "type": "free_agent",
+      "waiver_budget": []
+    },
+    {
+      "adds": {
+        "9225": 6
+      },
+      "consenter_ids": [
+        6
+      ],
+      "created": 1798088071390,
+      "creator": "470266618262319104",
+      "draft_picks": [],
+      "drops": null,
+      "leg": 16,
+      "metadata": null,
+      "roster_ids": [
+        6
+      ],
+      "settings": null,
+      "status": "complete",
+      "status_updated": 1798088071390,
+      "transaction_id": "1441689499972153344",
+      "type": "free_agent",
+      "waiver_budget": []
+    },
+    {
+      "adds": null,
+      "consenter_ids": [
+        6
+      ],
+      "created": 1798088067665,
+      "creator": "470266618262319104",
+      "draft_picks": [],
+      "drops": {
+        "12472": 6
+      },
+      "leg": 16,
+      "metadata": null,
+      "roster_ids": [
+        6
+      ],
+      "settings": null,
+      "status": "complete",
+      "status_updated": 1798088067665,
+      "transaction_id": "1441689484344172544",
+      "type": "free_agent",
+      "waiver_budget": []
+    },
     {
       "adds": null,
       "consenter_ids": [
@@ -6655,9 +6726,9 @@
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
-    "last_message_id": "1441611826545565696",
+    "last_message_id": "1441689810593923072",
     "last_message_text_map": null,
-    "last_message_time": 1798069552603,
+    "last_message_time": 1798088145449,
     "last_pinned_message_id": null,
     "last_read_id": null,
     "league_id": "1389708582278148096",
@@ -7514,7 +7585,6 @@
       "players": [
         "11560",
         "11632",
-        "12472",
         "1466",
         "3163",
         "4137",
@@ -7522,10 +7592,11 @@
         "5850",
         "6083",
         "6790",
+        "7021",
         "7526",
         "8134",
-        "8154",
         "9221",
+        "9225",
         "9228",
         "CLE",
         "LAC",
