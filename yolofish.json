@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_changed": "2026-12-25T07:04:07.928363+00:00"
+    "last_changed": "2026-12-25T14:43:16.805475+00:00"
   },
   "current_draft": {
     "created": 1785694854853,
@@ -6866,7 +6866,7 @@
       "daily_waivers": 1,
       "daily_waivers_days": 1024,
       "daily_waivers_hour": 0,
-      "daily_waivers_last_ran": 24,
+      "daily_waivers_last_ran": 25,
       "disable_adds": 0,
       "disable_trades": 0,
       "divisions": 4,
