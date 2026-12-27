@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_changed": "2026-12-27T07:43:21.992140+00:00"
+    "last_changed": "2026-12-27T14:50:43.934711+00:00"
   },
   "current_draft": {
     "created": 1785694854853,
@@ -852,7 +852,7 @@
         "12522",
         "12491",
         "12469",
-        "5872",
+        "9754",
         "11635",
         "7553",
         "13346",
@@ -6941,7 +6941,7 @@
       "daily_waivers": 1,
       "daily_waivers_days": 1024,
       "daily_waivers_hour": 0,
-      "daily_waivers_last_ran": 26,
+      "daily_waivers_last_ran": 27,
       "disable_adds": 0,
       "disable_trades": 0,
       "divisions": 4,
@@ -8043,7 +8043,7 @@
         "12522",
         "12491",
         "12469",
-        "5872",
+        "9754",
         "11635",
         "7553",
         "13346",
