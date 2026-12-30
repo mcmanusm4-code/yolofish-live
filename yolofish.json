@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "last_changed": "2026-12-30T07:27:43.884811+00:00"
+    "last_changed": "2026-12-30T15:29:35.107727+00:00"
   },
   "current_draft": {
     "created": 1785694854853,
@@ -446,6 +446,7 @@
       "players": [
         "11560",
         "11632",
+        "11729",
         "1466",
         "3163",
         "4137",
@@ -460,12 +461,12 @@
         "9225",
         "9228",
         "CLE",
-        "LAC",
         "SF"
       ],
       "players_points": {
         "11560": 0.0,
         "11632": 0.0,
+        "11729": 0.0,
         "1466": 0.0,
         "3163": 0.0,
         "4137": 0.0,
@@ -480,7 +481,6 @@
         "9225": 0.0,
         "9228": 0.0,
         "CLE": 0.0,
-        "LAC": 0.0,
         "SF": 0.0
       },
       "points": 0.0,
@@ -737,42 +737,42 @@
       "matchup_id": 1,
       "players": [
         "11564",
-        "11655",
+        "11579",
         "11786",
         "12492",
         "12501",
         "12506",
-        "12511",
         "13345",
         "13670",
+        "2306",
         "3294",
+        "5995",
         "6813",
         "7569",
         "8131",
         "8144",
         "8150",
         "9229",
-        "CAR",
         "GB"
       ],
       "players_points": {
         "11564": 0.0,
-        "11655": 0.0,
+        "11579": 0.0,
         "11786": 0.0,
         "12492": 0.0,
         "12501": 0.0,
         "12506": 0.0,
-        "12511": 0.0,
         "13345": 0.0,
         "13670": 0.0,
+        "2306": 0.0,
         "3294": 0.0,
+        "5995": 0.0,
         "6813": 0.0,
         "7569": 0.0,
         "8131": 0.0,
         "8144": 0.0,
         "8150": 0.0,
         "9229": 0.0,
-        "CAR": 0.0,
         "GB": 0.0
       },
       "points": 0.0,
@@ -6512,9 +6512,9 @@
     "last_author_id": "166666666666666666",
     "last_author_is_bot": true,
     "last_message_attachment": null,
-    "last_message_id": "1442702935459893248",
+    "last_message_id": "1443912251097501696",
     "last_message_text_map": null,
-    "last_message_time": 1798329693239,
+    "last_message_time": 1798618016555,
     "last_pinned_message_id": null,
     "last_read_id": null,
     "league_id": "1389708582278148096",
@@ -6631,7 +6631,7 @@
       "daily_waivers": 1,
       "daily_waivers_days": 1024,
       "daily_waivers_hour": 0,
-      "daily_waivers_last_ran": 29,
+      "daily_waivers_last_ran": 30,
       "disable_adds": 0,
       "disable_trades": 0,
       "divisions": 4,
@@ -6639,7 +6639,7 @@
       "last_report": 14,
       "last_scored_leg": 16,
       "league_average_match": 0,
-      "leg": 16,
+      "leg": 17,
       "max_keepers": 6,
       "max_subs": 0,
       "num_teams": 12,
@@ -6987,7 +6987,7 @@
     }
   ],
   "nfl_state": {
-    "display_week": 16,
+    "display_week": 17,
     "league_create_season": "2027",
     "league_season": "2026",
     "leg": 17,
@@ -7369,6 +7369,7 @@
       "players": [
         "11560",
         "11632",
+        "11729",
         "1466",
         "3163",
         "4137",
@@ -7383,7 +7384,6 @@
         "9225",
         "9228",
         "CLE",
-        "LAC",
         "SF"
       ],
       "reserve": [
@@ -7401,8 +7401,8 @@
         "ppts_decimal": 8,
         "ties": 0,
         "total_moves": 0,
-        "waiver_budget_used": 113,
-        "waiver_position": 12,
+        "waiver_budget_used": 150,
+        "waiver_position": 11,
         "wins": 9
       },
       "starters": [
@@ -7628,22 +7628,22 @@
       "player_map": null,
       "players": [
         "11564",
-        "11655",
+        "11579",
         "11786",
         "12492",
         "12501",
         "12506",
-        "12511",
         "13345",
         "13670",
+        "2306",
         "3294",
+        "5995",
         "6813",
         "7569",
         "8131",
         "8144",
         "8150",
         "9229",
-        "CAR",
         "GB"
       ],
       "reserve": [
@@ -7662,7 +7662,7 @@
         "ties": 0,
         "total_moves": 0,
         "waiver_budget_used": 150,
-        "waiver_position": 11,
+        "waiver_position": 12,
         "wins": 8
       },
       "starters": [
